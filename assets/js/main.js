@@ -1,5 +1,5 @@
 /**
- * Coqui Salón — Scroll Animations, Reserva WhatsApp, Lightbox y Gestión de Cookies
+ * Coqui Salón — Scroll Animations, WhatsApp Booking, Lightbox and Cookie Management
  */
 (() => {
   'use strict';
@@ -9,7 +9,7 @@
   const MAP_EMBED_URL =
     'https://maps.google.com/maps?q=Jaime+Zud%C3%A1%C3%B1ez+2605,+11300+Montevideo,+Uruguay&t=&z=16&ie=UTF8&iwloc=&output=embed';
 
-  // 1. Año dinámico
+  // 1. Dynamic year
   const yearEl = document.getElementById('current-year');
   if (yearEl) {
     yearEl.textContent = String(new Date().getFullYear());
@@ -26,7 +26,7 @@
     onScrollHeader();
   }
 
-  // 3. Menú móvil
+  // 3. Mobile menu
   const navToggle = document.getElementById('nav-toggle');
   const navMenu = document.getElementById('nav-menu');
   const closeMenu = () => {
@@ -46,7 +46,7 @@
     });
   }
 
-  // 4. Animaciones al hacer Scroll
+  // 4. Scroll animations
   const revealItems = document.querySelectorAll('.reveal');
   if (revealItems.length > 0) {
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -68,7 +68,7 @@
     }
   }
 
-  // 5. Autoselección de servicio
+  // 5. Service auto-selection
   const serviceSelect = document.getElementById('client-service');
   document.querySelectorAll('.service-link[data-service]').forEach((link) => {
     link.addEventListener('click', () => {
@@ -78,7 +78,7 @@
     });
   });
 
-  // 6. Formulario de pre-reserva por WhatsApp + validación de consentimiento
+  // 6. WhatsApp pre-booking form + consent validation
   const bookingForm = document.getElementById('booking-form');
   const feedbackEl = document.getElementById('form-feedback');
 
@@ -122,7 +122,7 @@
     });
   }
 
-  // 7. Lightbox de galería
+  // 7. Gallery lightbox
   const lightbox = document.getElementById('lightbox');
   const lightboxImg = document.getElementById('lightbox-img');
   const lightboxCaption = document.getElementById('lightbox-caption');
@@ -157,7 +157,7 @@
     if (e.key === 'Escape' && lightbox && !lightbox.hidden) closeLightbox();
   });
 
-  // 8. Gestión de Cookies y carga condicional de Google Maps
+  // 8. Cookie management and conditional Google Maps loading
   const mapContainer = document.getElementById('map-container');
   const loadMapBtn = document.getElementById('load-map-btn');
   const cookieBanner = document.getElementById('cookie-banner');
@@ -189,7 +189,7 @@
     try {
       localStorage.setItem(CONSENT_KEY, JSON.stringify(payload));
     } catch {
-      // Modo privado estricto
+      // Strict private mode (storage unavailable)
     }
     if (cookieBanner) cookieBanner.hidden = true;
     if (cookieModal) cookieModal.hidden = true;

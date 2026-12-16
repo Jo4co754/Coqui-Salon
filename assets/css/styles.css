@@ -57,7 +57,7 @@ a {
   margin-inline: auto;
 }
 
-/* Accesibilidad */
+/* Accessibility */
 .skip-link {
   position: absolute;
   left: -9999px;
@@ -78,7 +78,7 @@ a {
   outline-offset: 3px;
 }
 
-/* Tipografía */
+/* Typography */
 h1, h2, h3 {
   font-family: var(--font-display);
   font-weight: 600;
@@ -101,7 +101,7 @@ h3 { font-size: 1.6rem; }
   margin-bottom: 0.75rem;
 }
 
-/* Botones */
+/* Buttons */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -343,13 +343,13 @@ h3 { font-size: 1.6rem; }
 .info-card a { text-decoration: none; }
 .info-card a:hover { text-decoration: underline; }
 
-/* Secciones */
+/* Sections */
 .section { padding-block: clamp(4rem, 8vw, 6.5rem); }
 .section-alt { background: var(--bg-alt); }
 .section-header { max-width: 640px; margin-bottom: 3rem; }
 .section-header p { color: var(--text-muted); margin: 0; }
 
-/* Servicios */
+/* Services */
 .services-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -380,7 +380,7 @@ h3 { font-size: 1.6rem; }
 .service-link { margin-top: auto; font-weight: 600; font-size: 0.92rem; color: var(--accent); text-decoration: none; }
 .service-link:hover { text-decoration: underline; }
 
-/* Nosotros */
+/* About us */
 .about-grid {
   display: grid;
   grid-template-columns: 0.95fr 1.05fr;
@@ -431,7 +431,7 @@ h3 { font-size: 1.6rem; }
 .pillar strong { font-size: 0.95rem; }
 .pillar span { font-size: 0.86rem; color: var(--text-muted); }
 
-/* Galería */
+/* Gallery */
 .gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
 .gallery-item { margin: 0; }
 
@@ -493,7 +493,7 @@ h3 { font-size: 1.6rem; }
 .faq-item[open] summary::after { content: "−"; }
 .faq-item p { margin: 0.85rem 0 0; color: var(--text-muted); font-size: 0.95rem; }
 
-/* Contacto y Mapa */
+/* Contact and Map */
 .contact-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -612,7 +612,7 @@ h3 { font-size: 1.6rem; }
   color: var(--text-muted);
 }
 
-/* Footer Legal */
+/* Legal Footer */
 .site-footer {
   border-top: 1px solid var(--border);
   padding-block: 2.25rem 2rem;
@@ -661,7 +661,7 @@ h3 { font-size: 1.6rem; }
   padding-top: 1rem;
 }
 
-/* Páginas Legales */
+/* Legal Pages */
 .legal-page {
   padding-top: calc(var(--header-h) + 3.5rem);
   padding-bottom: 4.5rem;
@@ -754,7 +754,7 @@ h3 { font-size: 1.6rem; }
   cursor: pointer;
 }
 
-/* Banner & Modal de Cookies */
+/* Cookie Banner & Modal */
 .cookie-banner[hidden],
 .cookie-modal[hidden] {
   display: none;
@@ -854,7 +854,7 @@ h3 { font-size: 1.6rem; }
   margin-top: 1.25rem;
 }
 
-/* Botón Flotante WhatsApp */
+/* Floating WhatsApp Button */
 .whatsapp-float {
   position: fixed;
   right: 1.25rem;
@@ -873,7 +873,7 @@ h3 { font-size: 1.6rem; }
 
 .whatsapp-float:hover { transform: scale(1.08); background: #18723E; }
 
-/* Animaciones de Scroll */
+/* Scroll Animations */
 .reveal {
   opacity: 0;
   transition: opacity 0.75s var(--ease), transform 0.75s var(--ease);
