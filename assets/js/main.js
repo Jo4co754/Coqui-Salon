@@ -44,6 +44,9 @@
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') closeMenu();
     });
+    window.addEventListener('scroll', () => {
+      if (navMenu.classList.contains('is-open')) closeMenu();
+    }, { passive: true });
   }
 
   // 4. Scroll animations
@@ -225,4 +228,32 @@
   });
 
   loadMapBtn?.addEventListener('click', () => saveConsent(true));
+})();
+
+// Videos en bucle y sin sonido: versión ancha en pantallas grandes, vertical en celular.
+// Se reproducen solo mientras están a la vista; respetan reduced-motion y ahorro de datos.
+(function () {
+  const vids = document.querySelectorAll('.video-card video');
+  if (!vids.length) return;
+  if (window.matchMedia('(min-width: 700px)').matches) {
+    vids.forEach((v) => {
+      if (v.dataset.wide) { v.poster = v.dataset.posterWide; v.src = v.dataset.wide; }
+    });
+  }
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const saveData = navigator.connection && navigator.connection.saveData;
+  if (reduce || saveData || !('IntersectionObserver' in window)) return;
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      const v = entry.target;
+      if (entry.isIntersecting) {
+        v.preload = 'auto';
+        const p = v.play();
+        if (p && p.catch) p.catch(() => {});
+      } else {
+        v.pause();
+      }
+    });
+  }, { threshold: 0.4 });
+  vids.forEach((v) => io.observe(v));
 })();

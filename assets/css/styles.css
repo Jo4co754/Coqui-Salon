@@ -925,3 +925,40 @@ h3 { font-size: 1.6rem; }
   .nav-cta { text-align: center; }
   .pillars, .form-row { grid-template-columns: 1fr; }
 }
+
+/* Imágenes reales, ilustraciones de servicios e íconos SVG */
+.hero-media picture { display: block; width: 100%; height: 100%; }
+.info-icon svg, .map-pin svg { width: 24px; height: 24px; fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.map-pin svg { width: 32px; height: 32px; }
+.service-media { position: relative; margin: -2rem -2rem 1.5rem; aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--radius-md) var(--radius-md) 0 0; background: var(--bg-alt); }
+.service-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.media-tag { position: absolute; left: 0.75rem; bottom: 0.75rem; padding: 0.2rem 0.6rem; border-radius: 999px; background: rgba(30, 27, 24, 0.78); color: #fff; font-size: 0.75rem; letter-spacing: 0.02em; }
+.facade { margin: 0; text-align: center; }
+.facade img { width: 100%; max-width: 280px; aspect-ratio: 2 / 3; object-fit: cover; border-radius: var(--radius-md); }
+.facade figcaption { margin-top: 0.5rem; font-size: 0.85rem; color: var(--text-muted); }
+
+/* Logo y videos */
+.brand-logo { width: 44px; height: 44px; border-radius: 50%; display: block; flex-shrink: 0; }
+.footer-logo { width: 56px; height: 56px; border-radius: 50%; display: block; margin-bottom: 0.75rem; }
+.video-title { text-align: center; margin-top: 3.5rem; }
+.video-note { text-align: center; color: var(--text-muted); font-size: 0.95rem; margin: 0.5rem 0 1.5rem; }
+.video-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 300px)); gap: 1.5rem; justify-content: center; }
+.video-card { margin: 0; }
+.video-card video { width: 100%; aspect-ratio: 9 / 16; display: block; border-radius: var(--radius-md); background: #000; }
+.video-card figcaption { margin-top: 0.5rem; font-size: 0.9rem; color: var(--text-muted); }
+
+/* Proporciones: las imágenes con width/height no se deforman */
+img, video { height: auto; }
+.gallery-trigger img { aspect-ratio: 4 / 5; }
+.contact-grid { align-items: start; }
+.facade img { max-width: none; aspect-ratio: 16 / 9; max-height: 260px; object-position: 50% 40%; }
+.video-row { grid-template-columns: minmax(0, 340px); }
+.video-card video { aspect-ratio: 9 / 16; }
+@media (min-width: 700px) {
+  .video-row { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 1000px; margin-inline: auto; }
+  .video-card video { aspect-ratio: 16 / 9; }
+}
+.notfound { min-height: 70vh; display: grid; place-content: center; text-align: center; gap: 1rem; padding: 4rem 1.5rem; }
+
+.service-media picture, .gallery-trigger picture, .about-media picture { display: block; }
+.service-media picture { height: 100%; }
