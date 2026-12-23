@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es-UY">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Cookies | Coqui Salón</title>
+  <meta name="description" content="Información sobre el uso de almacenamiento local y cookies de terceros en el sitio web de Coqui Salón.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://coqui-salon.netlify.app/cookies.html">
+
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header scrolled" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Volver al inicio de Coqui Salón">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        <span class="brand-text">
+          <strong>Coqui Salón</strong>
+          <small>Montevideo</small>
+        </span>
+      </a>
+      <a href="index.html" class="btn btn-outline btn-sm">← Volver al sitio</a>
+    </div>
+  </header>
+
+  <main class="legal-page">
+    <div class="container legal-container">
+      <span class="eyebrow">Transparencia Digital</span>
+      <h1>Política de Cookies</h1>
+      <p class="legal-meta">Última actualización: diciembre de 2026</p>
+
+      <section class="legal-section">
+        <h2>1. ¿Qué son las cookies?</h2>
+        <p>Las cookies y tecnologías similares (como <code>localStorage</code>) son pequeños archivos que se guardan en tu navegador para recordar preferencias o permitir funciones específicas de un sitio web.</p>
+      </section>
+
+      <section class="legal-section">
+        <h2>2. Qué utiliza este sitio web</h2>
+        <p>En <strong>Coqui Salón</strong> aplicamos el principio de minimización de datos: <strong>no utilizamos cookies publicitarias, de perfilado ni de seguimiento estadístico invasivo</strong>.</p>
+        <ul>
+          <li><strong>Almacenamiento técnico esencial (<code>coqui_cookie_consent</code>):</strong> Se guarda únicamente en tu navegador mediante <code>localStorage</code> para recordar si aceptaste o rechazaste el mapa interactivo y evitar que el aviso vuelva a aparecer en cada visita.</li>
+          <li><strong>Cookies de terceros — Google Maps (opcional):</strong> El mapa interactivo de nuestra ubicación en Jaime Zudáñez 2605 solo se carga si otorgás tu consentimiento previo (o hacés clic en <em>"Cargar mapa interactivo"</em>). Google LLC puede establecer cookies técnicas y de preferencias al visualizar el mapa.</li>
+        </ul>
+      </section>
+
+      <section class="legal-section">
+        <h2>3. Cómo cambiar o retirar tu consentimiento</h2>
+        <p>Podés modificar tu elección en cualquier momento haciendo clic en el botón <strong>"Configurar cookies"</strong> del pie de página, o bloqueando/eliminando cookies desde la configuración de tu navegador (Chrome, Safari, Firefox, Edge).</p>
+        <p><button type="button" class="btn btn-primary btn-sm" id="open-cookie-settings-inline">Abrir preferencias de cookies</button></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong class="footer-brand">Coqui Salón</strong>
+        <p>Jaime Zudáñez 2605, Montevideo · Tel: 098 589 767</p>
+      </div>
+      <nav class="footer-legal" aria-label="Enlaces legales">
+        <a href="terminos.html">Términos y Condiciones</a>
+        <a href="privacidad.html">Política de Privacidad</a>
+        <a href="cookies.html">Política de Cookies</a>
+        <button type="button" class="footer-cookie-btn" id="open-cookie-settings">Configurar cookies</button>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="current-year">2026</span> Coqui Salón. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Cookie modal also available here -->
+  <div class="cookie-modal" id="cookie-modal" role="dialog" aria-modal="true" aria-labelledby="cookie-modal-title" hidden>
+    <div class="cookie-modal-backdrop" data-cookie-close></div>
+    <div class="cookie-modal-dialog">
+      <h2 id="cookie-modal-title">Preferencias de Cookies</h2>
+      <p>Podés elegir qué servicios opcionales querés habilitar durante tu visita.</p>
+      <div class="cookie-option">
+        <div>
+          <strong>Almacenamiento esencial</strong>
+          <small>Necesario para recordar tu elección de privacidad. Siempre activo.</small>
+        </div>
+        <span class="cookie-tag">Activo</span>
+      </div>
+      <label class="cookie-option cookie-toggle-row" for="toggle-maps-cookies">
+        <div>
+          <strong>Mapa interactivo (Google Maps)</strong>
+          <small>Permite visualizar el mapa embebido de Jaime Zudáñez 2605 dentro de la web.</small>
+        </div>
+        <input type="checkbox" id="toggle-maps-cookies">
+      </label>
+      <div class="cookie-modal-actions">
+        <button type="button" class="btn btn-outline btn-sm" data-cookie-close>Cancelar</button>
+        <button type="button" class="btn btn-primary btn-sm" id="cookie-save-btn">Guardar preferencias</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

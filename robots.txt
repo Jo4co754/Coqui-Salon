@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://coqui-salon.netlify.app/sitemap.xml
